@@ -1,0 +1,2186 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oakland Pool Services | Orlando Pool Cleaning</title>
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Flag Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flag-icons@6.6.6/css/flag-icons.min.css">
+    
+    <!-- AOS Library for Animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <style>
+        /* =============================================
+           OAKLAND POOL SERVICES - PREMIUM STYLESHEET
+           ============================================= */
+
+        /* VARIABLES */
+        :root {
+            --primary-blue: #005f99;
+            --primary-blue-dark: #004a7a;
+            --primary-blue-light: #4da8da;
+            --accent-orange: #ff7f00;
+            --accent-orange-dark: #e06c00;
+            --accent-gold: #ffc107;
+            --success-green: #28a745;
+            --neutral-white: #ffffff;
+            --neutral-light: #f8f9fa;
+            --neutral-gray: #6c757d;
+            --neutral-dark: #343a40;
+            --error-red: #dc3545;
+            --border-radius-sm: 8px;
+            --border-radius-md: 12px;
+            --border-radius-lg: 20px;
+            --transition-fast: 0.3s ease;
+            --transition-normal: 0.5s ease;
+            --shadow-light: 0 5px 15px rgba(0, 0, 0, 0.08);
+            --shadow-medium: 0 10px 30px rgba(0, 0, 0, 0.12);
+            --shadow-heavy: 0 20px 50px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* RESET & BASE STYLES */
+        *,
+        *::before,
+        *::after {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+
+        body {
+            font-family: 'Open Sans', sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            color: var(--neutral-dark);
+            background-color: var(--neutral-white);
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        /* TYPOGRAPHY */
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 1rem;
+            color: var(--primary-blue-dark);
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+        }
+
+        h2 {
+            font-size: 2.8rem;
+        }
+
+        h3 {
+            font-size: 1.8rem;
+        }
+
+        p {
+            margin-bottom: 1.5rem;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: color var(--transition-fast);
+        }
+
+        ul, ol {
+            list-style: none;
+        }
+
+        /* CONTAINER */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* LANGUAGE SYSTEM */
+        .language-flags {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        .language-flag {
+            width: 40px;
+            height: 30px;
+            border-radius: 4px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            opacity: 0.7;
+        }
+
+        .language-flag:hover {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+
+        .language-flag.active {
+            opacity: 1;
+            transform: scale(1.1);
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+        }
+
+        .language-flag .fi {
+            font-size: 1.2rem;
+            border-radius: 2px;
+        }
+
+        /* HEADER - TRANSPARENT */
+        .header {
+            background-color: transparent;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .header.scrolled {
+            background-color: rgba(0, 95, 153, 0.9);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        .header-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* LOGO GRANDE */
+        .logo-container {
+            display: flex;
+            align-items: center;
+            cursor: pointer;
+            text-decoration: none;
+            height: q000px;
+        }
+
+        .logo-image {
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .logo-image img {
+            height: 90px;
+            width: auto;
+            object-fit: contain;
+            transition: transform 0.3s ease;
+        }
+
+        /* LOGO MAIOR NO HEADER */
+        .logo-container {
+            height: 150px !important;
+        }
+
+        .logo-image img {
+            height: 350px !important;
+            width: auto !important;
+        }
+
+        .logo-image:hover img {
+            transform: scale(1.05);
+        }
+
+        /* NAVEGAÇÃO */
+        .nav-container {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            background-color: rgba(0, 95, 153, 0.8);
+            padding: 10px 20px;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+        }
+
+        .nav {
+            display: flex;
+            gap: 5px;
+        }
+
+        .nav-link {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 12px 20px;
+            border-radius: 50px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .nav-link:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50px;
+            transform: scale(0);
+            transition: transform 0.3s ease;
+        }
+
+        .nav-link:hover:before {
+            transform: scale(1);
+        }
+
+        .nav-link:hover {
+            color: var(--primary-blue-light);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        /* HERO SLIDER */
+        .hero-slider {
+            height: 600px;
+            position: relative;
+            overflow: hidden;
+            margin-top: 0;
+        }
+
+        .slides-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            opacity: 0;
+            transition: opacity 1.5s ease;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(0, 95, 153, 0.7), rgba(0, 95, 153, 0.4));
+            display: flex;
+            align-items: center;
+        }
+
+        .slide-content {
+            color: white;
+            max-width: 800px;
+            padding: 0 40px;
+            animation: fadeInUp 1s ease;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .slide-content h2 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            line-height: 1.2;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+            color: white;
+        }
+
+        .slide-content p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--primary-blue-dark);
+            color: white;
+            padding: 16px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 95, 153, 0.3);
+        }
+
+        .btn-primary:hover {
+            background-color: #003d63;
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(0, 95, 153, 0.4);
+        }
+
+        .slider-dots {
+            position: absolute;
+            bottom: 30px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 12px;
+            z-index: 10;
+        }
+
+        .dot {
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background-color: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .dot.active {
+            background-color: var(--primary-blue-light);
+            transform: scale(1.3);
+        }
+
+        /* SERVIÇOS */
+        .main-services {
+            background-color: #f0f7ff;
+            padding: 80px 0;
+            text-align: center;
+        }
+
+        .main-services h2 {
+            color: var(--primary-blue);
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+        }
+
+        .services-grid-top {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .service-card-top {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .service-card-top:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary-blue), var(--primary-blue-light));
+        }
+
+        .service-card-top:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon-top {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: white;
+            font-size: 2.2rem;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card-top:hover .service-icon-top {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        .service-card-top h3 {
+            color: var(--primary-blue);
+            margin-bottom: 15px;
+            font-size: 1.5rem;
+        }
+
+        .service-card-top p {
+            color: var(--neutral-gray);
+            font-size: 1.05rem;
+            line-height: 1.6;
+        }
+
+        /* SECTIONS */
+        .section {
+            padding: 100px 0;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: var(--primary-blue);
+            font-size: 2.8rem;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .section h2:after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background-color: var(--primary-blue-light);
+            border-radius: 2px;
+        }
+
+        .section p {
+            max-width: 800px;
+            margin: 40px auto 50px;
+            font-size: 1.2rem;
+            color: var(--neutral-gray);
+            line-height: 1.8;
+        }
+
+        /* ABOUT */
+        .about-features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .about-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            padding: 40px 30px;
+            text-align: center;
+            position: relative;
+        }
+
+        .about-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, var(--primary-blue), var(--primary-blue-light));
+        }
+
+        .about-card:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+        }
+
+        .about-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-dark));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            color: white;
+            font-size: 2.2rem;
+            transition: transform 0.5s ease;
+        }
+
+        .about-card:hover .about-icon {
+            transform: rotate(10deg) scale(1.1);
+        }
+
+        /* GALLERY */
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+        }
+
+        .gallery-item {
+            border-radius: 15px;
+            overflow: hidden;
+            height: 280px;
+            position: relative;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .gallery-item:hover {
+            transform: translateY(-15px) scale(1.03);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.7s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.1);
+        }
+
+        /* TESTIMONIALS */
+        .testimonials-container {
+            position: relative;
+            max-width: 800px;
+            margin: 50px auto 0;
+            overflow: hidden;
+        }
+
+        .testimonials-carousel {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial {
+            background-color: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            min-width: 100%;
+            position: relative;
+            transition: transform 0.4s ease;
+        }
+
+        .testimonial:hover {
+            transform: translateY(-10px);
+        }
+
+        .testimonial:before {
+            content: '"';
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            font-size: 5rem;
+            color: var(--primary-blue);
+            opacity: 0.2;
+            font-family: Georgia, serif;
+        }
+
+        .testimonial p {
+            font-style: italic;
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            line-height: 1.7;
+        }
+
+        .client-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .client-avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-blue), var(--primary-blue-light));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .carousel-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #ddd;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .carousel-dot.active {
+            background-color: var(--primary-blue-light);
+            transform: scale(1.3);
+        }
+
+        /* CONTACT */
+        .contact-form {
+            max-width: 700px;
+            margin: 50px auto 0;
+            background-color: white;
+            padding: 50px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            transition: transform 0.4s ease;
+        }
+
+        .contact-form:hover {
+            transform: translateY(-10px);
+        }
+
+        .form-group {
+            margin-bottom: 30px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--primary-blue);
+            font-size: 1.1rem;
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 18px;
+            border: 2px solid #e0e0e0;
+            border-radius: 10px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .form-control.error {
+            border-color: var(--error-red);
+            background-color: rgba(220, 53, 69, 0.05);
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+            box-shadow: 0 0 0 3px rgba(0, 95, 153, 0.2);
+        }
+
+        .error-message {
+            color: var(--error-red);
+            font-size: 0.9rem;
+            margin-top: 5px;
+            display: none;
+        }
+
+        .contact-info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+
+        .contact-info-item {
+            text-align: center;
+            padding: 30px 20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+            transition: all 0.4s ease;
+        }
+
+        .contact-info-item:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+        }
+
+        .contact-info-item i {
+            font-size: 2.8rem;
+            color: var(--primary-blue);
+            margin-bottom: 20px;
+        }
+
+        /* BOTÕES CLICÁVEIS */
+        .clickable-contact {
+            cursor: pointer;
+            color: var(--primary-blue);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .clickable-icon {
+            cursor: pointer;
+            color: var(--primary-blue);
+            transition: color 0.3s ease;
+        }
+
+        .clickable-contact:hover, .clickable-icon:hover {
+            color: var(--primary-blue-dark);
+        }
+
+        .map-button {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background-color: var(--primary-blue);
+            color: white;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .map-button:hover {
+            background-color: var(--primary-blue-dark);
+            transform: translateY(-2px);
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: var(--primary-blue-dark);
+            color: white;
+            padding: 70px 0 40px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 50px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.6rem;
+            margin-bottom: 30px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-column h3:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-blue-light);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-blue-light);
+            transform: translateX(8px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        /* CONTATO NO FOOTER */
+        .footer-contact {
+            color: rgba(255, 255, 255, 0.8);
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-contact:hover {
+            opacity: 0.9;
+        }
+
+        /* MODAIS */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            max-width: 800px;
+            max-height: 80vh;
+            overflow-y: auto;
+            position: relative;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 1200px) {
+            .services-grid-top {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .nav-container {
+                flex-direction: column;
+                gap: 20px;
+                width: 100%;
+                background-color: rgba(0, 95, 153, 0.9);
+                border-radius: 15px;
+                padding: 20px;
+            }
+            
+            .nav {
+                order: 1;
+                width: 100%;
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+            
+            .slide-content h2 {
+                font-size: 2.8rem;
+            }
+            
+            .main-services h2 {
+                font-size: 2.2rem;
+            }
+            
+            .services-grid-top {
+                grid-template-columns: 1fr;
+            }
+            
+            .about-features {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo-image img {
+                height: 70px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-inner {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .logo-container {
+                height: 80px;
+            }
+            
+            .logo-image img {
+                height: 60px;
+            }
+            
+            .slide-content h2 {
+                font-size: 2.2rem;
+            }
+            
+            .slide-content p {
+                font-size: 1.1rem;
+            }
+            
+            .section h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero-slider {
+                height: 500px;
+            }
+            
+            .contact-form {
+                padding: 30px 20px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .slide-content h2 {
+                font-size: 1.8rem;
+            }
+            
+            .section h2 {
+                font-size: 1.8rem;
+            }
+            
+            .gallery-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .main-services h2 {
+                font-size: 1.8rem;
+            }
+            
+            .nav-link {
+                padding: 8px 15px;
+                font-size: 0.9rem;
+            }
+            
+            .language-flag {
+                width: 35px;
+                height: 25px;
+            }
+            
+            .logo-image img {
+                height: 50px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER COM APENAS A LOGO (IMAGEM) -->
+    <header class="header" id="mainHeader">
+        <div class="container">
+            <div class="header-inner">
+                <a class="logo-container" id="logoButton" href="#">
+                    <div class="logo-image">
+                    <!-- IMAGEM DA LOGO -->
+                        <img src="images/logo.png.png" alt="Oakland Pool Services Logo" style="height: 300px;">
+                    </div>
+                </a>
+                
+                <div class="nav-container">
+                    <nav class="nav">
+                        <a href="#home" class="nav-link" data-i18n="home">Home</a>
+                        <a href="#about" class="nav-link" data-i18n="about">About</a>
+                        <a href="#services" class="nav-link" data-i18n="services">Services</a>
+                        <a href="#gallery" class="nav-link" data-i18n="gallery">Gallery</a>
+                        <a href="#testimonials" class="nav-link" data-i18n="testimonials">Testimonials</a>
+                        <a href="#contact" class="nav-link" data-i18n="contact">Contact</a>
+                    </nav>
+                    
+                    <!-- BANDEIRAS FUNCIONAIS COM TRADUÇÃO -->
+                    <div class="language-flags">
+                        <div class="language-flag active" data-lang="en" title="English">
+                            <span class="fi fi-us"></span>
+                        </div>
+                        <div class="language-flag" data-lang="pt" title="Português">
+                            <span class="fi fi-br"></span>
+                        </div>
+                        <div class="language-flag" data-lang="es" title="Español">
+                            <span class="fi fi-es"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SLIDER PRIMEIRO -->
+    <section class="hero-slider" id="home">
+        <div class="slides-container">
+            <!-- Imagem 1 - Piscina residencial -->
+            <!-- Imagem 1 -->
+            <div class="slide active" style="background-image: url('images/pool1.jpg')"></div>
+
+            <!-- Imagem 2 -->
+            <div class="slide" style="background-image: url('images/pool2.jpg')"></div>
+
+            <!-- Imagem 3 -->
+            <div class="slide" style="background-image: url('images/pool3.jpg')"></div>
+
+            <!-- Imagem 4 -->
+            <div class="slide" style="background-image: url('images/pool4.jpg')"></div>
+            
+            <div class="slide-overlay">
+                <div class="container">
+                    <div class="slide-content">
+                        <h2 data-i18n="hero-title">Professional Pool Cleaning in Orlando</h2>
+                        <p data-i18n="hero-text">Weekly maintenance, chemical balancing, and equipment inspection to keep your pool pristine year-round.</p>
+                        <a href="#contact" class="btn-primary" data-i18n="hero-button">Get a Free Quote</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Indicadores do slider -->
+        <div class="slider-dots">
+            <div class="dot active" data-slide="0"></div>
+            <div class="dot" data-slide="1"></div>
+            <div class="dot" data-slide="2"></div>
+            <div class="dot" data-slide="3"></div>
+        </div>
+    </section>
+
+    <!-- SERVIÇOS EMBAIXO DO HERO -->
+    <section class="main-services" id="services">
+        <div class="container">
+            <h2 data-i18n="services-title">Our Professional Pool Services</h2>
+            <div class="services-grid-top">
+                <!-- Serviço 1 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3 data-i18n="residential-title">Residential Pool Service</h3>
+                    <p data-i18n="residential-text">Complete weekly maintenance for your home pool. We handle everything from cleaning to chemical balancing.</p>
+                </div>
+                
+                <!-- Serviço 2 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3 data-i18n="commercial-title">Commercial Pool Service</h3>
+                    <p data-i18n="commercial-text">Professional maintenance for hotels, apartments, and businesses. Meets all health regulations.</p>
+                </div>
+                
+                <!-- Serviço 3 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-umbrella-beach"></i>
+                    </div>
+                    <h3 data-i18n="vacation-title">Vacation Home Pool Service</h3>
+                    <p data-i18n="vacation-text">Specialized service for rental properties. Keep your pool guest-ready for every booking.</p>
+                </div>
+                
+                <!-- Serviço 4 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3 data-i18n="weekly-title">Weekly Cleaning</h3>
+                    <p data-i18n="weekly-text">Thorough cleaning including vacuuming, brushing, skimming, and tile cleaning for crystal clear water.</p>
+                </div>
+                
+                <!-- Serviço 5 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3 data-i18n="chemical-title">Chemical Balancing</h3>
+                    <p data-i18n="chemical-text">Professional water testing and chemical adjustment for safe, comfortable swimming water.</p>
+                </div>
+                
+                <!-- Serviço 6 -->
+                <div class="service-card-top">
+                    <div class="service-icon-top">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 data-i18n="equipment-title">Equipment Inspection</h3>
+                    <p data-i18n="equipment-text">Regular check of pumps, filters, heaters, and automation systems to prevent breakdowns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 data-i18n="about-title">About Oakland Pool Services</h2>
+            <p data-i18n="about-text">We're committed to providing exceptional pool cleaning and maintenance services across Orlando. Our team ensures your pool stays clean, safe, and beautiful all year round.</p>
+            
+            <div class="about-features">
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3 data-i18n="weekly-service">Weekly Service</h3>
+                    <p data-i18n="weekly-service-text">Consistent weekly visits on your preferred day. We work around your schedule to provide reliable service.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3 data-i18n="modern-equipment">Modern Equipment</h3>
+                    <p data-i18n="modern-equipment-text">We use state-of-the-art cleaning technology and tools to ensure the best results for your pool.</p>
+                </div>
+                
+                <div class="about-card">
+                    <div class="about-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h3 data-i18n="friendly-staff">Friendly Staff</h3>
+                    <p data-i18n="friendly-staff-text">Our courteous and professional technicians are trained to provide excellent customer service.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY - TODAS IMAGENS DE PISCINAS LIMPAS -->
+    <section class="section" id="gallery" style="background-color: #f9f9f9;">
+        <div class="container">
+            <h2 data-i18n="gallery-title">Our Work</h2>
+            <p data-i18n="gallery-text">Browse through our portfolio of beautifully maintained pools across Orlando.</p>
+            
+            <div class="gallery-grid">
+                <!-- 1ª imagem -->
+<div class="gallery-item">
+    <img src="images/pool2.jpg" alt="Piscina limpa">
+</div>
+
+        <!-- 2ª imagem -->
+        <div class="gallery-item">
+             <img src="images/pool5.jpg" alt="Piscina residencial">
+        </div>
+
+        <!-- 3ª imagem -->
+        <div class="gallery-item">
+            <img src="images/pool6.jpg" alt="Piscina azul">
+        </div>
+
+        <!-- 4ª imagem -->
+        <div class="gallery-item">
+            <img src="images/pool4.jpg" alt="Piscina cristalina">
+        </div>
+
+        <!-- 5ª imagem -->
+        <div class="gallery-item">
+            <img src="images/pool1.jpg" alt="Manutenção de piscina">
+        </div>
+
+        <!-- 6ª imagem -->
+        <div class="gallery-item">
+            <img src="images/pool3.jpg" alt="Equipamentos de piscina">
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS - CAROUSEL COM VÁRIAS PESSOAS -->
+    <section class="section" id="testimonials">
+        <div class="container">
+            <h2 data-i18n="testimonials-title">What Our Clients Say</h2>
+            <p data-i18n="testimonials-text">Don't just take our word for it - hear from our satisfied customers.</p>
+            
+            <div class="testimonials-container">
+                <div class="testimonials-carousel" id="testimonialsCarousel">
+                    <!-- Testimonial 1 - Sarah Chen -->
+                    <div class="testimonial">
+                        <p data-i18n="testimonial1">"Oakland Pool Services has been maintaining our vacation rental pool for two years. Their flexible scheduling and attention to detail ensure our pool is always perfect for guests. Highly recommended!"</p>
+                        
+                        <div class="client-info">
+                            <div class="client-avatar">SC</div>
+                            <div>
+                                <div class="client-name">Sarah Chen</div>
+                                <div>Vacation Property Owner, Orlando</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 2 - New Person -->
+                    <div class="testimonial">
+                        <p data-i18n="testimonial2">"I've been using Oakland Pool Services for 6 months and my pool has never looked better. The team is professional, punctual, and the water is always crystal clear. Excellent service!"</p>
+                        
+                        <div class="client-info">
+                            <div class="client-avatar">MR</div>
+                            <div>
+                                <div class="client-name">Michael Rodriguez</div>
+                                <div>Homeowner, Winter Park</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 3 - New Person -->
+                    <div class="testimonial">
+                        <p data-i18n="testimonial3">"As a hotel manager, I rely on Oakland Pool Services to keep our pool pristine for guests. Their commercial service is top-notch and they always work around our schedule. 5-star service!"</p>
+                        
+                        <div class="client-info">
+                            <div class="client-avatar">JC</div>
+                            <div>
+                                <div class="client-name">Jennifer Carter</div>
+                                <div>Hotel Manager, International Drive</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Testimonial 4 - New Person -->
+                    <div class="testimonial">
+                        <p data-i18n="testimonial4">"We had multiple pool companies before finding Oakland. They're the only ones who consistently get the chemical balance right. Our pool is always swim-ready, even with Florida's changing weather."</p>
+                        
+                        <div class="client-info">
+                            <div class="client-avatar">TW</div>
+                            <div>
+                                <div class="client-name">Thomas Wilson</div>
+                                <div>Homeowner, Lake Nona</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-nav">
+                    <div class="carousel-dot active" data-index="0"></div>
+                    <div class="carousel-dot" data-index="1"></div>
+                    <div class="carousel-dot" data-index="2"></div>
+                    <div class="carousel-dot" data-index="3"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT - FORMULÁRIO FUNCIONAL -->
+    <section class="section" id="contact" style="background-color: #f0f7ff;">
+        <div class="container">
+            <h2 data-i18n="contact-title">Contact Us</h2>
+            <p data-i18n="contact-text">Ready for a sparkling clean pool? Get in touch for a free consultation or quote.</p>
+            
+            <!-- FORMULÁRIO QUE ENVIA PARA EMAIL -->
+            <form class="contact-form" action="https://formspree.io/f/mzdgoleg" method="POST" id="contactForm">
+                <div class="form-group">
+                    <label for="name" data-i18n="name-label">Full Name *</label>
+                    <input type="text" id="name" name="name" class="form-control" placeholder="Your name" required>
+                    <div class="error-message" id="nameError">Please enter your full name</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email" data-i18n="email-label">Email Address *</label>
+                    <input type="email" id="email" name="email" class="form-control" placeholder="your.email@example.com" required>
+                    <div class="error-message" id="emailError">Please enter a valid email address</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone" data-i18n="phone-label">Phone Number *</label>
+                    <input type="tel" id="phone" name="phone" class="form-control" placeholder="123-456-7890" required>
+                    <div class="error-message" id="phoneError">Please enter a valid phone number</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="service" data-i18n="service-label">Service Interested In *</label>
+                    <select id="service" name="service" class="form-control" required>
+                        <option value="" data-i18n="service-option1">Select a service</option>
+                        <option value="residential" data-i18n="service-option2">Residential Pool Service</option>
+                        <option value="commercial" data-i18n="service-option3">Commercial Pool Service</option>
+                        <option value="vacation" data-i18n="service-option4">Vacation Home Pool Service</option>
+                        <option value="weekly" data-i18n="service-option5">Weekly Cleaning</option>
+                        <option value="chemical" data-i18n="service-option6">Chemical Balancing</option>
+                        <option value="equipment" data-i18n="service-option7">Equipment Inspection</option>
+                    </select>
+                    <div class="error-message" id="serviceError">Please select a service</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="message" data-i18n="message-label">Message *</label>
+                    <textarea id="message" name="message" class="form-control" rows="6" placeholder="Tell us about your pool and service needs..." required></textarea>
+                    <div class="error-message" id="messageError">Please enter your message</div>
+                </div>
+                
+                <button type="submit" class="btn-primary" style="width: 100%; padding: 20px; font-size: 1.2rem;">
+                    <span data-i18n="send-button">Send Message</span> <i class="fas fa-paper-plane" style="margin-left: 10px;"></i>
+                </button>
+                
+                <div style="margin-top: 20px; text-align: center; font-size: 0.9rem; color: var(--neutral-gray);" data-i18n="response-time">
+                    We'll respond within 24 hours
+                </div>
+            </form>
+            
+            <div class="contact-info-grid">
+                <div class="contact-info-item">
+                    <i class="fas fa-phone-alt clickable-icon" onclick="callPhone('407-454-3023')"></i>
+                    <h3 data-i18n="call-us">Call Us</h3>
+                    <p class="clickable-contact" onclick="callPhone('407-454-3023')">407-454-3023</p>
+                    <p style="font-size: 0.9rem; margin-top: 5px;" data-i18n="hours">Mon-Fri: 8am-6pm</p>
+                </div>
+                
+                <div class="contact-info-item">
+                    <i class="fas fa-envelope clickable-icon" onclick="sendEmail('contact@oaklandpool.info')"></i>
+                    <h3 data-i18n="email-us">Email Us</h3>
+                    <p class="clickable-contact" onclick="sendEmail('contact@oaklandpool.info')">contact@oaklandpool.info</p>
+                    <p style="font-size: 0.9rem; margin-top: 5px;" data-i18n="response-247">24/7 response</p>
+                </div>
+                
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3 data-i18n="serving-orlando">Serving Orlando</h3>
+                    <p data-i18n="serving-area">Orange County & Surrounding Areas</p>
+                    <a href="https://maps.google.com/?q=Orlando+Orange+County+Florida" target="_blank" class="map-button">
+                        View on Maps
+                    </a>
+                    <p style="font-size: 0.9rem; margin-top: 5px;" data-i18n="mobile-service">Mobile service - we come to you!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER - ATUALIZADO -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3 data-i18n="footer-about">Oakland Pool Services</h3>
+                    <p data-i18n="footer-about-text">Professional pool cleaning and maintenance services in Orlando, Florida. Certified, insured, and dedicated to excellence since 2024.</p>
+                    <div style="display: flex; gap: 15px; margin-top: 20px;">
+                        <a href="#" style="color: white; font-size: 1.5rem;"><i class="fab fa-facebook"></i></a>
+                        <a href="https://www.instagram.com/oaklandpoolservice?igsh=cWx6NnNtY2hlZGxn" target="_blank" style="color: white; font-size: 1.5rem;"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-i18n="quick-links">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-i18n="home">Home</a></li>
+                        <li><a href="#about" data-i18n="about">About Us</a></li>
+                        <li><a href="#services" data-i18n="services">Services</a></li>
+                        <li><a href="#gallery" data-i18n="gallery">Gallery</a></li>
+                        <li><a href="#testimonials" data-i18n="testimonials">Testimonials</a></li>
+                        <li><a href="#contact" data-i18n="contact">Contact Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-i18n="our-services">Our Services</h3>
+                    <ul class="footer-links">
+                        <li><a href="#services" data-i18n="residential-title">Residential Pool Service</a></li>
+                        <li><a href="#services" data-i18n="commercial-title">Commercial Pool Service</a></li>
+                        <li><a href="#services" data-i18n="vacation-title">Vacation Home Pool Service</a></li>
+                        <li><a href="#services" data-i18n="weekly-title">Weekly Cleaning</a></li>
+                        <li><a href="#services" data-i18n="chemical-title">Chemical Balancing</a></li>
+                        <li><a href="#services" data-i18n="equipment-title">Equipment Inspection</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h3 data-i18n="contact-info">Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone-alt" style="margin-right: 10px;"></i> 
+                            <span class="footer-contact" onclick="callPhone('407-454-3023')">407-454-3023</span>
+                        </li>
+                        <li><i class="fas fa-envelope" style="margin-right: 10px;"></i> 
+                            <span class="footer-contact" onclick="sendEmail('contact@oaklandpool.info')">contact@oaklandpool.info</span>
+                        </li>
+                        <li><i class="fas fa-clock" style="margin-right: 10px;"></i> <span data-i18n="hours">Mon-Fri: 8am-6pm</span></li>
+                        <li><i class="fas fa-map-marker-alt" style="margin-right: 10px;"></i> 
+                            <a href="https://maps.google.com/?q=Orlando+Orange+County+Florida" target="_blank" style="color: rgba(255, 255, 255, 0.8);">Serving Orlando Area</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> <span data-i18n="copyright">Oakland Pool Services. All rights reserved.</span> | 
+                   <a href="#privacy-policy" style="color: rgba(255, 255, 255, 0.7);" onclick="showPrivacyPolicy()" data-i18n="privacy">Privacy Policy</a> | 
+                   <a href="#terms-of-service" style="color: rgba(255, 255, 255, 0.7);" onclick="showTermsOfService()" data-i18n="terms">Terms of Service</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL PARA PRIVACY POLICY -->
+    <div id="privacyModal" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal()" style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--primary-blue);">&times;</button>
+            <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Privacy Policy</h2>
+            <div style="text-align: left;">
+                <h3>Information We Collect</h3>
+                <p>We collect information that you provide directly to us, including your name, email address, phone number, and any other information you choose to provide when contacting us through our website.</p>
+                
+                <h3>How We Use Your Information</h3>
+                <p>We use the information we collect to:</p>
+                <ul>
+                    <li>Respond to your inquiries and provide customer service</li>
+                    <li>Send you information about our services</li>
+                    <li>Improve our website and services</li>
+                    <li>Communicate with you about promotions, upcoming events, and other news</li>
+                </ul>
+                
+                <h3>Information Sharing</h3>
+                <p>We do not sell, trade, or otherwise transfer your personally identifiable information to outside parties except as required by law.</p>
+                
+                <h3>Data Security</h3>
+                <p>We implement a variety of security measures to maintain the safety of your personal information.</p>
+                
+                <h3>Contact Us</h3>
+                <p>If you have any questions about this Privacy Policy, please contact us at contact@oaklandpool.info</p>
+                
+                <p><em>Last updated: <span id="privacyDate"></span></em></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PARA TERMS OF SERVICE -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <button onclick="closeModal()" style="position: absolute; top: 15px; right: 15px; background: none; border: none; font-size: 1.5rem; cursor: pointer; color: var(--primary-blue);">&times;</button>
+            <h2 style="color: var(--primary-blue); margin-bottom: 20px;">Terms of Service</h2>
+            <div style="text-align: left;">
+                <h3>Agreement to Terms</h3>
+                <p>By accessing our website and using our services, you agree to be bound by these Terms of Service.</p>
+                
+                <h3>Services Provided</h3>
+                <p>Oakland Pool Services provides professional pool cleaning, maintenance, and related services in the Orlando area. All services are performed by trained and certified technicians.</p>
+                
+                <h3>Payment Terms</h3>
+                <p>Services are billed on a monthly basis. Payment is due upon receipt of invoice. Late payments may be subject to additional fees.</p>
+                
+                <h3>Cancellation Policy</h3>
+                <p>Services may be cancelled with at least 48 hours notice. Same-day cancellations may be subject to a cancellation fee.</p>
+                
+                <h3>Liability</h3>
+                <p>Oakland Pool Services is fully insured and bonded. We carry liability insurance to protect our clients and our business.</p>
+                
+                <h3>Changes to Terms</h3>
+                <p>We reserve the right to modify these terms at any time. We will notify users of any material changes to the Terms of Service.</p>
+                
+                <h3>Contact Information</h3>
+                <p>For questions about these Terms of Service, please contact us at contact@oaklandpool.info</p>
+                
+                <p><em>Last updated: <span id="termsDate"></span></em></p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // =============================================
+        // TRADUÇÃO MULTILÍNGUA
+        // =============================================
+        const translations = {
+            en: {
+                // Navegação
+                "home": "Home",
+                "about": "About",
+                "services": "Services",
+                "gallery": "Gallery",
+                "testimonials": "Testimonials",
+                "contact": "Contact",
+                
+                // Hero Slider
+                "hero-title": "Professional Pool Cleaning in Orlando",
+                "hero-text": "Weekly maintenance, chemical balancing, and equipment inspection to keep your pool pristine year-round.",
+                "hero-button": "Get a Free Quote",
+                
+                // Serviços
+                "services-title": "Our Professional Pool Services",
+                "residential-title": "Residential Pool Service",
+                "residential-text": "Complete weekly maintenance for your home pool. We handle everything from cleaning to chemical balancing.",
+                "commercial-title": "Commercial Pool Service",
+                "commercial-text": "Professional maintenance for hotels, apartments, and businesses. Meets all health regulations.",
+                "vacation-title": "Vacation Home Pool Service",
+                "vacation-text": "Specialized service for rental properties. Keep your pool guest-ready for every booking.",
+                "weekly-title": "Weekly Cleaning",
+                "weekly-text": "Thorough cleaning including vacuuming, brushing, skimming, and tile cleaning for crystal clear water.",
+                "chemical-title": "Chemical Balancing",
+                "chemical-text": "Professional water testing and chemical adjustment for safe, comfortable swimming water.",
+                "equipment-title": "Equipment Inspection",
+                "equipment-text": "Regular check of pumps, filters, heaters, and automation systems to prevent breakdowns.",
+                
+                // About
+                "about-title": "About Oakland Pool Services",
+                "about-text": "We're committed to providing exceptional pool cleaning and maintenance services across Orlando. Our team ensures your pool stays clean, safe, and beautiful all year round.",
+                "weekly-service": "Weekly Service",
+                "weekly-service-text": "Consistent weekly visits on your preferred day. We work around your schedule to provide reliable service.",
+                "modern-equipment": "Modern Equipment",
+                "modern-equipment-text": "We use state-of-the-art cleaning technology and tools to ensure the best results for your pool.",
+                "friendly-staff": "Friendly Staff",
+                "friendly-staff-text": "Our courteous and professional technicians are trained to provide excellent customer service.",
+                
+                // Gallery
+                "gallery-title": "Our Work",
+                "gallery-text": "Browse through our portfolio of beautifully maintained pools across Orlando.",
+                
+                // Testimonials
+                "testimonials-title": "What Our Clients Say",
+                "testimonials-text": "Don't just take our word for it - hear from our satisfied customers.",
+                "testimonial1": "Oakland Pool Services has been maintaining our vacation rental pool for two years. Their flexible scheduling and attention to detail ensure our pool is always perfect for guests. Highly recommended!",
+                "testimonial2": "I've been using Oakland Pool Services for 6 months and my pool has never looked better. The team is professional, punctual, and the water is always crystal clear. Excellent service!",
+                "testimonial3": "As a hotel manager, I rely on Oakland Pool Services to keep our pool pristine for guests. Their commercial service is top-notch and they always work around our schedule. 5-star service!",
+                "testimonial4": "We had multiple pool companies before finding Oakland. They're the only ones who consistently get the chemical balance right. Our pool is always swim-ready, even with Florida's changing weather.",
+                
+                // Contact
+                "contact-title": "Contact Us",
+                "contact-text": "Ready for a sparkling clean pool? Get in touch for a free consultation or quote.",
+                "name-label": "Full Name *",
+                "name-placeholder": "Your name",
+                "email-label": "Email Address *",
+                "email-placeholder": "your.email@example.com",
+                "phone-label": "Phone Number *",
+                "phone-placeholder": "407-454-3023",
+                "service-label": "Service Interested In *",
+                "service-option1": "Select a service",
+                "service-option2": "Residential Pool Service",
+                "service-option3": "Commercial Pool Service",
+                "service-option4": "Vacation Home Pool Service",
+                "service-option5": "Weekly Cleaning",
+                "service-option6": "Chemical Balancing",
+                "service-option7": "Equipment Inspection",
+                "message-label": "Message *",
+                "message-placeholder": "Tell us about your pool and service needs...",
+                "send-button": "Send Message",
+                "response-time": "We'll respond within 24 hours",
+                "call-us": "Call Us",
+                "email-us": "Email Us",
+                "serving-orlando": "Serving Orlando",
+                "hours": "Mon-Fri: 8am-6pm",
+                "response-247": "24/7 response",
+                "serving-area": "Orange County & Surrounding Areas",
+                "mobile-service": "Mobile service - we come to you!",
+                
+                // Footer
+                "footer-about": "Oakland Pool Services",
+                "footer-about-text": "Professional pool cleaning and maintenance services in Orlando, Florida. Certified, insured, and dedicated to excellence since 2024.",
+                "quick-links": "Quick Links",
+                "our-services": "Our Services",
+                "contact-info": "Contact Info",
+                "privacy": "Privacy Policy",
+                "terms": "Terms of Service",
+                "copyright": "Oakland Pool Services. All rights reserved."
+            },
+            
+            pt: {
+                // Navegação
+                "home": "Início",
+                "about": "Sobre",
+                "services": "Serviços",
+                "gallery": "Galeria",
+                "testimonials": "Depoimentos",
+                "contact": "Contato",
+                
+                // Hero Slider
+                "hero-title": "Limpeza Profissional de Piscinas em Orlando",
+                "hero-text": "Manutenção semanal, balanceamento químico e inspeção de equipamentos para manter sua piscina impecável o ano todo.",
+                "hero-button": "Solicitar Orçamento Grátis",
+                
+                // Serviços
+                "services-title": "Nossos Serviços Profissionais de Piscina",
+                "residential-title": "Serviço Residencial",
+                "residential-text": "Manutenção semanal completa para sua piscina residencial. Cuidamos de tudo, da limpeza ao balanceamento químico.",
+                "commercial-title": "Serviço Comercial",
+                "commercial-text": "Manutenção profissional para hotéis, apartamentos e empresas. Atende a todas as regulamentações de saúde.",
+                "vacation-title": "Serviço para Casas de Férias",
+                "vacation-text": "Serviço especializado para propriedades de aluguel. Mantenha sua piscina pronta para hóspedes em todas as reservas.",
+                "weekly-title": "Limpeza Semanal",
+                "weekly-text": "Limpeza completa incluindo aspiração, escovação, remoção de folhas e limpeza de azulejos para água cristalina.",
+                "chemical-title": "Balanceamento Químico",
+                "chemical-text": "Teste de água profissional e ajuste químico para água de natação segura e confortável.",
+                "equipment-title": "Inspeção de Equipamentos",
+                "equipment-text": "Verificação regular de bombas, filtros, aquecedores e sistemas de automação para evitar falhas.",
+                
+                // About
+                "about-title": "Sobre a Oakland Pool Services",
+                "about-text": "Estamos comprometidos em fornecer serviços excepcionais de limpeza e manutenção de piscinas em Orlando. Nossa equipe garante que sua piscina permaneça limpa, segura e bonita o ano todo.",
+                "weekly-service": "Serviço Semanal",
+                "weekly-service-text": "Visitas semanais consistentes no seu dia preferido. Trabalhamos de acordo com sua agenda para fornecer um serviço confiável.",
+                "modern-equipment": "Equipamentos Modernos",
+                "modern-equipment-text": "Usamos tecnologia e ferramentas de limpeza de última geração para garantir os melhores resultados para sua piscina.",
+                "friendly-staff": "Equipe Amigável",
+                "friendly-staff-text": "Nossos técnicos corteses e profissionais são treinados para fornecer um excelente atendimento ao cliente.",
+                
+                // Gallery
+                "gallery-title": "Nosso Trabalho",
+                "gallery-text": "Navegue pelo nosso portfólio de piscinas lindamente mantidas em Orlando.",
+                
+                // Testimonials
+                "testimonials-title": "O Que Nossos Clientes Dizem",
+                "testimonials-text": "Não acredite apenas em nossa palavra - ouça nossos clientes satisfeitos.",
+                "testimonial1": "A Oakland Pool Services mantém nossa piscina de aluguel de férias há dois anos. Sua programação flexível e atenção aos detalhes garantem que nossa piscina esteja sempre perfeita para os hóspedes. Altamente recomendado!",
+                "testimonial2": "Uso a Oakland Pool Services há 6 meses e minha piscina nunca esteve melhor. A equipe é profissional, pontual e a água está sempre cristalina. Serviço excelente!",
+                "testimonial3": "Como gerente de hotel, confio na Oakland Pool Services para manter nossa piscina impecável para os hóspedes. Seu serviço comercial é de primeira linha e sempre trabalham de acordo com nossa programação. Serviço 5 estrelas!",
+                "testimonial4": "Tivemos várias empresas de piscina antes de encontrar a Oakland. Eles são os únicos que consistentemente acertam o equilíbrio químico. Nossa piscina está sempre pronta para nadar, mesmo com o clima mutável da Flórida.",
+                
+                // Contact
+                "contact-title": "Entre em Contato",
+                "contact-text": "Pronto para uma piscina brilhante e limpa? Entre em contato para uma consulta gratuita ou orçamento.",
+                "name-label": "Nome Completo *",
+                "name-placeholder": "Seu nome",
+                "email-label": "Endereço de Email *",
+                "email-placeholder": "seu.email@exemplo.com",
+                "phone-label": "Telefone *",
+                "phone-placeholder": "407-454-3023",
+                "service-label": "Serviço de Interesse *",
+                "service-option1": "Selecione um serviço",
+                "service-option2": "Serviço Residencial",
+                "service-option3": "Serviço Comercial",
+                "service-option4": "Serviço para Casas de Férias",
+                "service-option5": "Limpeza Semanal",
+                "service-option6": "Balanceamento Químico",
+                "service-option7": "Inspeção de Equipamentos",
+                "message-label": "Mensagem *",
+                "message-placeholder": "Conte-nos sobre sua piscina e necessidades de serviço...",
+                "send-button": "Enviar Mensagem",
+                "response-time": "Responderemos em até 24 horas",
+                "call-us": "Ligue para Nós",
+                "email-us": "Envie-nos um Email",
+                "serving-orlando": "Atendemos Orlando",
+                "hours": "Seg-Sex: 8h-18h",
+                "response-247": "Resposta 24/7",
+                "serving-area": "Condado de Orange e Arredores",
+                "mobile-service": "Serviço móvel - vamos até você!",
+                
+                // Footer
+                "footer-about": "Oakland Pool Services",
+                "footer-about-text": "Serviços profissionais de limpeza e manutenção de piscinas em Orlando, Flórida. Certificados, segurados e dedicados à excelência desde 2024.",
+                "quick-links": "Links Rápidos",
+                "our-services": "Nossos Serviços",
+                "contact-info": "Informações de Contato",
+                "privacy": "Política de Privacidade",
+                "terms": "Termos de Serviço",
+                "copyright": "Oakland Pool Services. Todos os direitos reservados."
+            },
+            
+            es: {
+                // Navegação
+                "home": "Inicio",
+                "about": "Acerca de",
+                "services": "Servicios",
+                "gallery": "Galería",
+                "testimonials": "Testimonios",
+                "contact": "Contacto",
+                
+                // Hero Slider
+                "hero-title": "Limpieza Profesional de Piscinas en Orlando",
+                "hero-text": "Mantenimiento semanal, equilibrio químico e inspección de equipos para mantener su piscina impecable durante todo el año.",
+                "hero-button": "Obtener Presupuesto Gratuito",
+                
+                // Serviços
+                "services-title": "Nuestros Servicios Profesionales de Piscina",
+                "residential-title": "Servicio Residencial",
+                "residential-text": "Mantenimiento semanal completo para su piscina residencial. Nos encargamos de todo, desde la limpieza hasta el equilibrio químico.",
+                "commercial-title": "Servicio Comercial",
+                "commercial-text": "Mantenimiento profesional para hoteles, apartamentos y empresas. Cumple con todas las regulaciones de salud.",
+                "vacation-title": "Servicio para Casas de Vacaciones",
+                "vacation-text": "Servicio especializado para propiedades de alquiler. Mantenga su piscina lista para huéspedes en cada reserva.",
+                "weekly-title": "Limpieza Semanal",
+                "weekly-text": "Limpieza completa que incluye aspiración, cepillado, eliminación de hojas y limpieza de azulejos para agua cristalina.",
+                "chemical-title": "Equilibrio Químico",
+                "chemical-text": "Prueba de agua profesional y ajuste químico para agua de natación segura y cómoda.",
+                "equipment-title": "Inspección de Equipos",
+                "equipment-text": "Verificación regular de bombas, filtros, calentadores y sistemas de automatización para prevenir fallas.",
+                
+                // About
+                "about-title": "Acerca de Oakland Pool Services",
+                "about-text": "Estamos comprometidos a proporcionar servicios excepcionales de limpeza y mantenimiento de piscinas en Orlando. Nuestro equipo asegura que su piscina permanezca limpia, segura y hermosa durante todo el año.",
+                "weekly-service": "Servicio Semanal",
+                "weekly-service-text": "Visitas semanales consistentes en su día preferido. Trabajamos según su horario para proporcionar un servicio confiable.",
+                "modern-equipment": "Equipos Modernos",
+                "modern-equipment-text": "Utilizamos tecnología y herramientas de limpieza de última generación para garantizar los mejores resultados para su piscina.",
+                "friendly-staff": "Personal Amigable",
+                "friendly-staff-text": "Nuestros técnicos corteses y profesionales están capacitados para brindar un excelente servicio al cliente.",
+                
+                // Gallery
+                "gallery-title": "Nuestro Trabajo",
+                "gallery-text": "Navegue a través de nuestro portafolio de piscinas bellamente mantenidas en Orlando.",
+                
+                // Testimonials
+                "testimonials-title": "Lo Que Dicen Nuestros Clientes",
+                "testimonials-text": "No tome solo nuestra palabra - escuche a nuestros clientes satisfechos.",
+                "testimonial1": "Oakland Pool Services ha estado manteniendo nuestra piscina de alquiler vacacional durante dos años. Su programación flexible y atención al detalle aseguran que nuestra piscina siempre esté perfecta para los huéspedes. ¡Altamente recomendado!",
+                "testimonial2": "He estado usando Oakland Pool Services durante 6 meses y mi piscina nunca se ha visto mejor. El equipo es profesional, puntual y el agua siempre está cristalina. ¡Servicio excelente!",
+                "testimonial3": "Como gerente de hotel, confío en Oakland Pool Services para mantener nuestra piscina impecable para los huéspedes. Su servicio comercial es de primera clase y siempre trabajan según nuestro horario. ¡Servicio de 5 estrellas!",
+                "testimonial4": "Tuvimos varias empresas de piscinas antes de encontrar Oakland. Son los únicos que consistentemente logran el equilibrio químico correcto. Nuestra piscina siempre está lista para nadar, incluso con el clima cambiante de Florida.",
+                
+                // Contact
+                "contact-title": "Contáctenos",
+                "contact-text": "¿Listo para una piscina brillante y limpia? Póngase en contacto para una consulta gratuita o presupuesto.",
+                "name-label": "Nombre Completo *",
+                "name-placeholder": "Su nombre",
+                "email-label": "Dirección de Email *",
+                "email-placeholder": "su.email@ejemplo.com",
+                "phone-label": "Número de Teléfono *",
+                "phone-placeholder": "407-454-3023",
+                "service-label": "Servicio de Interés *",
+                "service-option1": "Seleccione un servicio",
+                "service-option2": "Servicio Residencial",
+                "service-option3": "Servicio Comercial",
+                "service-option4": "Servicio para Casas de Vacaciones",
+                "service-option5": "Limpieza Semanal",
+                "service-option6": "Equilibrio Químico",
+                "service-option7": "Inspección de Equipos",
+                "message-label": "Mensaje *",
+                "message-placeholder": "Cuéntenos sobre su piscina y necesidades de servicio...",
+                "send-button": "Enviar Mensaje",
+                "response-time": "Responderemos dentro de 24 horas",
+                "call-us": "Llámenos",
+                "email-us": "Envíenos un Email",
+                "serving-orlando": "Servimos Orlando",
+                "hours": "Lun-Vie: 8am-6pm",
+                "response-247": "Respuesta 24/7",
+                "serving-area": "Condado de Orange y Alrededores",
+                "mobile-service": "Servicio móvil - ¡vamos a usted!",
+                
+                // Footer
+                "footer-about": "Oakland Pool Services",
+                "footer-about-text": "Servicios profesionales de limpieza y mantenimiento de piscinas en Orlando, Florida. Certificados, asegurados y dedicados a la excelencia desde 2024.",
+                "quick-links": "Enlaces Rápidos",
+                "our-services": "Nuestros Servicios",
+                "contact-info": "Información de Contacto",
+                "privacy": "Política de Privacidad",
+                "terms": "Términos de Servicio",
+                "copyright": "Oakland Pool Services. Todos los direitos reservados."
+            }
+        };
+
+        // Função para traduzir a página
+        function translatePage(language) {
+            // Atualizar as bandeiras ativas
+            document.querySelectorAll('.language-flag').forEach(flag => {
+                flag.classList.remove('active');
+            });
+            document.querySelector(`.language-flag[data-lang="${language}"]`).classList.add('active');
+            
+            // Atualizar o atributo lang do html
+            document.documentElement.lang = language;
+            
+            // Traduzir todos os elementos com data-i18n
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[language] && translations[language][key]) {
+                    if (element.tagName === 'INPUT' || element.tagName === 'TEXTAREA') {
+                        element.setAttribute('placeholder', translations[language][key]);
+                    } else if (element.tagName === 'OPTION') {
+                        element.textContent = translations[language][key];
+                    } else {
+                        element.textContent = translations[language][key];
+                    }
+                }
+            });
+            
+            // Salvar preferência de idioma
+            localStorage.setItem('preferred-language', language);
+        }
+
+        // =============================================
+        // INICIALIZAÇÃO
+        // =============================================
+        document.addEventListener('DOMContentLoaded', function() {
+            // HEADER SCROLL EFFECT
+            const header = document.getElementById('mainHeader');
+            window.addEventListener('scroll', function() {
+                if (window.scrollY > 100) {
+                    header.classList.add('scrolled');
+                } else {
+                    header.classList.remove('scrolled');
+                }
+            });
+
+            // BOTÃO DA LOGO QUE ATUALIZA A PÁGINA
+            const logoButton = document.getElementById('logoButton');
+            
+            if (logoButton) {
+                logoButton.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    window.location.reload();
+                });
+            }
+            
+            // SLIDER AUTOMÁTICO
+            const slides = document.querySelectorAll('.slide');
+            const dots = document.querySelectorAll('.dot');
+            let currentSlide = 0;
+            let slideInterval;
+            
+            const slideTimes = [4000, 3500, 4500, 5000];
+            
+            function showSlide(index) {
+                slides.forEach(slide => slide.classList.remove('active'));
+                dots.forEach(dot => dot.classList.remove('active'));
+                
+                slides[index].classList.add('active');
+                dots[index].classList.add('active');
+                
+                currentSlide = index;
+            }
+            
+            function nextSlide() {
+                let nextIndex = (currentSlide + 1) % slides.length;
+                showSlide(nextIndex);
+            }
+            
+            function startSlider() {
+                slideInterval = setInterval(nextSlide, slideTimes[currentSlide]);
+            }
+            
+            function resetSlider() {
+                clearInterval(slideInterval);
+                startSlider();
+            }
+            
+            // Event listeners para os dots
+            dots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    showSlide(index);
+                    resetSlider();
+                });
+            });
+            
+            // Pausar slider quando o mouse estiver sobre ele
+            const heroSlider = document.querySelector('.hero-slider');
+            heroSlider.addEventListener('mouseenter', () => {
+                clearInterval(slideInterval);
+            });
+            
+            heroSlider.addEventListener('mouseleave', () => {
+                resetSlider();
+            });
+            
+            // Iniciar o slider
+            startSlider();
+            
+            // CAROUSEL DE TESTEMUNHAIS
+            const carousel = document.getElementById('testimonialsCarousel');
+            const carouselDots = document.querySelectorAll('.carousel-dot');
+            let currentTestimonial = 0;
+            let carouselInterval;
+            
+            function showTestimonial(index) {
+                carousel.style.transform = `translateX(-${index * 100}%)`;
+                carouselDots.forEach(dot => dot.classList.remove('active'));
+                carouselDots[index].classList.add('active');
+                currentTestimonial = index;
+            }
+            
+            function nextTestimonial() {
+                let nextIndex = (currentTestimonial + 1) % carouselDots.length;
+                showTestimonial(nextIndex);
+            }
+            
+            function startCarousel() {
+                carouselInterval = setInterval(nextTestimonial, 5000);
+            }
+            
+            // Event listeners para os dots do carousel
+            carouselDots.forEach((dot, index) => {
+                dot.addEventListener('click', () => {
+                    showTestimonial(index);
+                    clearInterval(carouselInterval);
+                    startCarousel();
+                });
+            });
+            
+            // Pausar carousel quando o mouse estiver sobre ele
+            const testimonialsContainer = document.querySelector('.testimonials-container');
+            testimonialsContainer.addEventListener('mouseenter', () => {
+                clearInterval(carouselInterval);
+            });
+            
+            testimonialsContainer.addEventListener('mouseleave', () => {
+                startCarousel();
+            });
+            
+            // Iniciar carousel de testemunhos
+            startCarousel();
+            
+            // FORMULÁRIO - VALIDAÇÃO
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                // Validação em tempo real
+                const nameInput = document.getElementById('name');
+                const emailInput = document.getElementById('email');
+                const phoneInput = document.getElementById('phone');
+                const serviceSelect = document.getElementById('service');
+                const messageInput = document.getElementById('message');
+                
+                // Função de validação de email
+                function validateEmail(email) {
+                    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                    return emailRegex.test(email);
+                }
+                
+                // Função de validação de telefone
+                function validatePhone(phone) {
+                    const phoneRegex = /^[\d\s\-\+\(\)]{10,}$/;
+                    return phoneRegex.test(phone);
+                }
+                
+                // Validação em tempo real para cada campo
+                nameInput.addEventListener('blur', function() {
+                    if (this.value.trim() === '') {
+                        this.classList.add('error');
+                        document.getElementById('nameError').style.display = 'block';
+                    } else {
+                        this.classList.remove('error');
+                        document.getElementById('nameError').style.display = 'none';
+                    }
+                });
+                
+                emailInput.addEventListener('blur', function() {
+                    if (!validateEmail(this.value.trim())) {
+                        this.classList.add('error');
+                        document.getElementById('emailError').style.display = 'block';
+                    } else {
+                        this.classList.remove('error');
+                        document.getElementById('emailError').style.display = 'none';
+                    }
+                });
+                
+                phoneInput.addEventListener('blur', function() {
+                    if (!validatePhone(this.value.trim())) {
+                        this.classList.add('error');
+                        document.getElementById('phoneError').style.display = 'block';
+                    } else {
+                        this.classList.remove('error');
+                        document.getElementById('phoneError').style.display = 'none';
+                    }
+                });
+                
+                serviceSelect.addEventListener('change', function() {
+                    if (this.value === '') {
+                        this.classList.add('error');
+                        document.getElementById('serviceError').style.display = 'block';
+                    } else {
+                        this.classList.remove('error');
+                        document.getElementById('serviceError').style.display = 'none';
+                    }
+                });
+                
+                messageInput.addEventListener('blur', function() {
+                    if (this.value.trim() === '') {
+                        this.classList.add('error');
+                        document.getElementById('messageError').style.display = 'block';
+                    } else {
+                        this.classList.remove('error');
+                        document.getElementById('messageError').style.display = 'none';
+                    }
+                });
+                
+                // Validação no submit
+                contactForm.addEventListener('submit', function(e) {
+                    let isValid = true;
+                    
+                    // Reset errors
+                    document.querySelectorAll('.error-message').forEach(el => {
+                        el.style.display = 'none';
+                    });
+                    document.querySelectorAll('.form-control').forEach(el => {
+                        el.classList.remove('error');
+                    });
+                    
+                    // Validate name
+                    if (nameInput.value.trim() === '') {
+                        nameInput.classList.add('error');
+                        document.getElementById('nameError').style.display = 'block';
+                        isValid = false;
+                    }
+                    
+                    // Validate email
+                    if (!validateEmail(emailInput.value.trim())) {
+                        emailInput.classList.add('error');
+                        document.getElementById('emailError').style.display = 'block';
+                        isValid = false;
+                    }
+                    
+                    // Validate phone
+                    if (!validatePhone(phoneInput.value.trim())) {
+                        phoneInput.classList.add('error');
+                        document.getElementById('phoneError').style.display = 'block';
+                        isValid = false;
+                    }
+                    
+                    // Validate service
+                    if (serviceSelect.value === '') {
+                        serviceSelect.classList.add('error');
+                        document.getElementById('serviceError').style.display = 'block';
+                        isValid = false;
+                    }
+                    
+                    // Validate message
+                    if (messageInput.value.trim() === '') {
+                        messageInput.classList.add('error');
+                        document.getElementById('messageError').style.display = 'block';
+                        isValid = false;
+                    }
+                    
+                    if (!isValid) {
+                        e.preventDefault();
+                        // Scroll to first error
+                        const firstError = document.querySelector('.error');
+                        if (firstError) {
+                            firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                        }
+                    } else {
+                        const submitBtn = this.querySelector('button[type="submit"]');
+                        const originalText = submitBtn.innerHTML;
+                        
+                        // Feedback visual de envio
+                        submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
+                        submitBtn.disabled = true;
+                        
+                        setTimeout(() => {
+                            submitBtn.innerHTML = originalText;
+                            submitBtn.disabled = false;
+                        }, 3000);
+                    }
+                });
+            }
+            
+            // Smooth scrolling para links âncora
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        const headerHeight = document.querySelector('.header').offsetHeight;
+                        window.scrollTo({
+                            top: targetElement.offsetTop - headerHeight,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // Atualizar ano atual no footer e datas
+            const currentYear = new Date().getFullYear();
+            document.getElementById('currentYear').textContent = currentYear;
+            document.getElementById('privacyDate').textContent = 'January 2026';
+            document.getElementById('termsDate').textContent = 'January 2026';
+            
+            // Adicionar efeito de pulso extra quando o mouse passar sobre elementos
+            const pulseElements = document.querySelectorAll('.service-card-top, .about-card, .gallery-item, .contact-info-item');
+            pulseElements.forEach(el => {
+                el.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-15px) scale(1.03)';
+                });
+                
+                el.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // Efeito de pulso para nav links
+            const navLinks = document.querySelectorAll('.nav-link');
+            navLinks.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px)';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+            
+            // SISTEMA DE TRADUÇÃO - Event listeners para bandeiras
+            document.querySelectorAll('.language-flag').forEach(flag => {
+                flag.addEventListener('click', function() {
+                    const language = this.getAttribute('data-lang');
+                    translatePage(language);
+                });
+            });
+            
+            // Verificar idioma salvo ou usar padrão
+            const savedLanguage = localStorage.getItem('preferred-language') || 'en';
+            translatePage(savedLanguage);
+        });
+        
+        // =============================================
+        // FUNÇÕES PARA TELEFONE E EMAIL CLICÁVEIS
+        // =============================================
+        function callPhone(phoneNumber) {
+            const cleanNumber = phoneNumber.replace(/\D/g, '');
+            
+            if (/Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent)) {
+                // Para dispositivos móveis: tenta WhatsApp primeiro, depois ligação
+                if (confirm(`Call ${phoneNumber} or send WhatsApp message?`)) {
+                    // Tenta abrir WhatsApp
+                    window.open(`https://wa.me/${cleanNumber}?text=Hello, I would like to inquire about your pool services.`, '_blank');
+                } else {
+                    // Faz ligação normal
+                    window.location.href = `tel:${cleanNumber}`;
+                }
+            } else {
+                // Para desktop: copia o número
+                const shouldCall = confirm(`Call ${phoneNumber}?\n\nOn desktop, please copy the number: ${phoneNumber}`);
+                if (shouldCall && navigator.clipboard) {
+                    navigator.clipboard.writeText(phoneNumber).then(() => {
+                        alert(`Phone number ${phoneNumber} copied to clipboard!\nYou can now paste it into your phone app.`);
+                    });
+                }
+            }
+        }
+        
+        function sendEmail(emailAddress) {
+            window.location.href = `mailto:${emailAddress}?subject=Oakland Pool Services Inquiry&body=Hello, I would like to inquire about your pool services.`;
+        }
+        
+        // =============================================
+        // FUNÇÕES PARA OS MODAIS
+        // =============================================
+        function showPrivacyPolicy() {
+            event.preventDefault();
+            document.getElementById('privacyModal').style.display = 'flex';
+        }
+        
+        function showTermsOfService() {
+            event.preventDefault();
+            document.getElementById('termsModal').style.display = 'flex';
+        }
+        
+        function closeModal() {
+            document.getElementById('privacyModal').style.display = 'none';
+            document.getElementById('termsModal').style.display = 'none';
+        }
+        
+        // Fechar modal quando clicar fora
+        window.addEventListener('click', function(event) {
+            const privacyModal = document.getElementById('privacyModal');
+            const termsModal = document.getElementById('termsModal');
+            
+            if (event.target === privacyModal) {
+                privacyModal.style.display = 'none';
+            }
+            
+            if (event.target === termsModal) {
+                termsModal.style.display = 'none';
+            }
+        });
+        
+        // Fechar modal com ESC key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>
